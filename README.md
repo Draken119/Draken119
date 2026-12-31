@@ -104,17 +104,17 @@ Publicada no PyPI, documentada e feita a partir de um problema real que eu tinha
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/?username=Draken119&show_icons=true&theme=transparent&hide_border=true&title_color=aaaaaa&text_color=999999&icon_color=cccccc&bg_color=0d0d0d&include_all_commits=true&count_private=true&custom_title=Estat%C3%ADsticas"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/?username=Draken119&show_icons=true&theme=transparent&hide_border=true&title_color=aaaaaa&text_color=999999&icon_color=cccccc&bg_color=0d0d0d&include_all_commits=true&count_private=true&custom_title=Estat%C3%ADsticas"/>
 <img width="49%" src="https://streak-stats.demolab.com?user=Draken119&theme=transparent&hide_border=true&stroke=2a2a2a&ring=aaaaaa&fire=cccccc&currStreakLabel=aaaaaa&sideLabels=777777&currStreakNum=ffffff&sideNums=aaaaaa&dates=666666&background=0d0d0d"/>
 
 <br/><br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Draken119&layout=compact&theme=transparent&hide_border=true&title_color=aaaaaa&text_color=999999&bg_color=0d0d0d&langs_count=6&custom_title=Linguagens+mais+usadas"/>
-<img width="49%" src="https://github-profile-trophy.vercel.app/?username=Draken119&theme=darkhub&no-frame=true&column=3&margin-w=4&margin-h=4&no-bg=true"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Draken119&layout=compact&theme=transparent&hide_border=true&title_color=aaaaaa&text_color=999999&bg_color=0d0d0d&langs_count=6&custom_title=Linguagens+mais+usadas"/>
+<img width="49%" src="https://github-trophies.vercel.app/?username=Draken119&theme=darkhub&no-frame=true&column=3&margin-w=4&margin-h=4&no-bg=true"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Draken119&bg_color=0d0d0d&color=aaaaaa&line=555555&point=cccccc&area=true&area_color=222222&hide_border=true&custom_title=Atividade+de+contribui%C3%A7%C3%A3o" width="98%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Draken119&bg_color=0d0d0d&color=aaaaaa&line=555555&point=cccccc&area=true&area_color=222222&hide_border=true&custom_title=Atividade+de+contribui%C3%A7%C3%A3o" width="98%"/>
 
 </div>
 
